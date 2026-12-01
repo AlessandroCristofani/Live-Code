@@ -8,13 +8,13 @@ window.addEventListener('scroll',()=>{
         linkColor.forEach((navLink) => {
             navLink.style.color='var(--white-custom)';
         });
-        logo_navbar.src="http://127.0.0.1:5500/media/logo-w.png";
+        logo_navbar.src="http://127.0.0.1:5500/images/whitelogo.png";
     } else {
         navbarColor.style.backgroundColor='transparent';
         linkColor.forEach((navLink) => {
             navLink.style.color='var(--dark-custom)';
         });
-        logo_navbar.src="http://127.0.0.1:5500/media/logo-g.png";
+        logo_navbar.src="http://127.0.0.1:5500/images/favicon.png";
     }
 })
 

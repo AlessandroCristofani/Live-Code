@@ -44,8 +44,8 @@
 }
 
 .bg-hero {
-    height: 60vh;
-    background: linear-gradient(rgba(124,124,124,0.5), rgba(120,120,120,0.509)), url('./media/header.jpg');
+    height: 70vh;
+    background: linear-gradient(rgba(124,124,124,0.5), rgba(120,120,120,0.509)), url('./images/header.jpg');
     background-position: top;
     background-size: cover;
     border-radius: 10px;
