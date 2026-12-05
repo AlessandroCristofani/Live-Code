@@ -2,11 +2,19 @@
     font-family: "Nunito", sans-serif;
 }
 
+body {
+    background-color: var(--white-custom);
+}
+
 :root {
-    --dark-custom: #1D242D;
-    --grey-custom: rgb(132,130,128);
-    --accent-custom: #E31A0B;
+    --dark-custom: #1E293B;
+    --grey-custom: #64748B;
+    --accent-custom: #F37021;
+    --accent-two-custom: #4CAF50;
     --white-custom: rgb(234,238,242);
+    --blu-custom: #0F3D68;
+    --lightblue-custom: #2B90D9;
+    --section-bg: #F4F6F8;
 }
 
 .bg-accent-custom {
@@ -18,11 +26,11 @@
 }
 
 .bg-first-custom {
-    background-color: var(--dark-custom);
+    background-color: var(--blu-custom);
 }
 
 .text-dark-custom {
-    color: var(--dark-custom);
+    color: var(--blu-custom);
 }
 
 .navbar {
@@ -96,7 +104,7 @@
 
 /* Increment */
 .number-section {
-    height: 15vh;
+    height: 25vh;
     border-radius: 10px;
     box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
 }
@@ -115,19 +123,33 @@
 }
 
 .card-custom{
-    height: 200px;
+    height: fit-content;
     width: 30%;
-    border: 2px solid var(--grey-custom);
+    min-width: fit-content;
+    border-radius: 20px;
+    margin-bottom: 75px;
+}
+
+.articolo {
+    width: 100%;
+    border: 2px solid var(--lightblue-custom);
     border-radius: 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
-    margin-bottom: 20px;
     text-align: center;
 }
 
 #cardWrapper{
     height: 75vh;
     overflow-y: scroll;
+}
+
+.filtro {
+    background: none;
+    border: none;
+    outline: none;
+    padding: 0;
+    cursor: pointer;
 }

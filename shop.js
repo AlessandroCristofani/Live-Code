@@ -31,10 +31,17 @@ fetch('./shop.json')
             let div=document.createElement('div');
             div.classList.add('card-custom');
             div.innerHTML=`
-                <p class="h3" title="${ad.name}">${ad.name}</p>
-                <p class="lead">${ad.category}</p>
-                <p>${ad.price}</p>
-            `;
+            <div class="card articolo">
+                <img src="./images/favicon.png" class="card-img-top logo mt-2" alt="immagine prodotto">
+                <div class="card-body">
+                    <h5 class="card-title ${ad.name}">${ad.name}</h5>
+                    <p class="card-text lead">${ad.category}</p>
+                    <p>${ad.price} €</p>
+                    <p>Venditore: ${ad.seller}</p>
+                    <a href="#" class="btn btn-primary">Aggiungi al carrello</a>
+                </div>
+            </div>
+`;
             cardWrapper.appendChild(div);
         })
     }

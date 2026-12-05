@@ -4,7 +4,7 @@ let logo_navbar=document.querySelector('#logo_navbar');
 
 window.addEventListener('scroll',()=>{
     if(window.scrollY>0){
-        navbarColor.style.backgroundColor='var(--dark-custom)';
+        navbarColor.style.backgroundColor='var(--blu-custom)';
         linkColor.forEach((navLink) => {
             navLink.style.color='var(--white-custom)';
         });
@@ -12,7 +12,7 @@ window.addEventListener('scroll',()=>{
     } else {
         navbarColor.style.backgroundColor='transparent';
         linkColor.forEach((navLink) => {
-            navLink.style.color='var(--dark-custom)';
+            navLink.style.color='var(--blu-custom)';
         });
         logo_navbar.src="http://127.0.0.1:5500/images/favicon.png";
     }
@@ -57,9 +57,13 @@ observer.observe(numberOne);
 //Reviews
 
 let reviews=[
-    {name: 'Obi-Wan', review: 'May the Force be with you'},
-    {name: 'Anakin', review: 'I am your father!'},
-    {name: 'Yoda', review: 'Much to learn you have'},
+    {name: 'Riko7$', review: 'Cavolo fa veramente paura! Beh volevo qualcosa che impressionasse... la paura tende ad impressionare Ma é sicura? È piú che sicura, é a prova di morte.'},
+    {name: 'John McEnroe', review: 'Buonasera, mi chiamo John McEnroe, mi sono trovato soddisfatto per la ricerca di bilocale in zona Casa del Diavolo'},
+    {name: 'Noyz Narcos', review: 'Me so immaginato il funerale mio, cazzo ce volevo sta pur io'},
+    {name: 'Marracash', review: "Pensavo fosse una roba da pischelli...ma poi ti tira dentro, di brutto"},
+    {name: 'Simon di Monfort', review: "Usatelo tutti"},
+    {name: 'Pelataiz', review: "Yeah!"},
+    {name: 'Kid Yugi', review: "Sciamn"},
 ]
 
 let carouselInner=document.querySelector('.carousel-inner');
@@ -70,7 +74,7 @@ reviews.forEach((review)=>{
     div.innerHTML=`
         <div class="reviewCard">
             <p class="lead fw-bold">${review.name}</p>
-            <p class="p-3">${review.review}</p>
+            <p class="p-3 col-7 text-center">${review.review}</p>
         </div>
     `
     carouselInner.appendChild(div);
